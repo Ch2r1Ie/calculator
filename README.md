@@ -2,6 +2,8 @@
 
 A clean, scientific calculator Chrome extension built with Manifest V3. No build step, bundler, or dependencies — all files are static and loaded directly by Chrome.
 
+<img width="320" height="523" alt="image" src="https://github.com/user-attachments/assets/55bb8897-71a8-4ba1-8218-914d29a5c425" />
+
 ## Features
 
 - **Standard arithmetic** — addition, subtraction, multiplication, division
