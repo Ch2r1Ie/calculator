@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="calculator round-xl">
+
+    <!-- Top bar -->
+    <div class="topbar">
+      <button class="topbar-btn" id="historyToggle" title="History">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+        </svg>
+      </button>
+      <span class="topbar-title">Calculator</span>
+      <button class="topbar-btn" id="sciToggle" title="Scientific mode">fn</button>
+    </div>
+
+    <!-- History panel -->
+    <div class="history-panel" id="historyPanel">
+      <div class="history-header">
+        <span>History</span>
+        <button id="clearHistory">Clear</button>
+      </div>
+      <div class="history-list" id="historyList">
+        <p class="history-empty">No history yet</p>
+      </div>
+    </div>
+
+    <!-- Display -->
+    <div class="display">
+      <div class="display-meta">
+        <span class="angle-mode" id="angleMode"></span>
+      </div>
+      <div class="expression" id="expression">&nbsp;</div>
+      <div class="result" id="result">0</div>
+    </div>
+
+    <!-- Scientific panel -->
+    <div class="sci-panel" id="sciPanel">
+      <button class="btn btn-sci" data-action="sci" data-value="sin">sin</button>
+      <button class="btn btn-sci" data-action="sci" data-value="cos">cos</button>
+      <button class="btn btn-sci" data-action="sci" data-value="tan">tan</button>
+      <button class="btn btn-sci btn-sci-toggle" id="angleModeBtn">DEG</button>
+
+      <button class="btn btn-sci" data-action="sci" data-value="sqrt">√x</button>
+      <button class="btn btn-sci" data-action="sci" data-value="square">x²</button>
+      <button class="btn btn-sci" data-action="sci" data-value="pow">xʸ</button>
+      <button class="btn btn-sci" data-action="sci" data-value="reciprocal">1/x</button>
+
+      <button class="btn btn-sci" data-action="sci" data-value="log">log</button>
+      <button class="btn btn-sci" data-action="sci" data-value="ln">ln</button>
+      <button class="btn btn-sci" data-action="sci" data-value="pi">π</button>
+      <button class="btn btn-sci" data-action="sci" data-value="euler">e</button>
+    </div>
+
+    <!-- Main buttons -->
+    <div class="buttons">
+      <!-- Row 1 -->
+      <button class="btn btn-secondary" id="clearBtn" data-action="clear">AC</button>
+      <button class="btn btn-secondary" data-action="sign">+/−</button>
+      <button class="btn btn-secondary" data-action="backspace">⌫</button>
+      <button class="btn btn-op" data-action="op" data-value="/">÷</button>
+
+      <!-- Row 2 -->
+      <button class="btn btn-num" data-action="digit" data-value="7">7</button>
+      <button class="btn btn-num" data-action="digit" data-value="8">8</button>
+      <button class="btn btn-num" data-action="digit" data-value="9">9</button>
+      <button class="btn btn-op" data-action="op" data-value="*">×</button>
+
+      <!-- Row 3 -->
+      <button class="btn btn-num" data-action="digit" data-value="4">4</button>
+      <button class="btn btn-num" data-action="digit" data-value="5">5</button>
+      <button class="btn btn-num" data-action="digit" data-value="6">6</button>
+      <button class="btn btn-op" data-action="op" data-value="-">−</button>
+
+      <!-- Row 4 -->
+      <button class="btn btn-num" data-action="digit" data-value="1">1</button>
+      <button class="btn btn-num" data-action="digit" data-value="2">2</button>
+      <button class="btn btn-num" data-action="digit" data-value="3">3</button>
+      <button class="btn btn-op" data-action="op" data-value="+">+</button>
+
+      <!-- Row 5 -->
+      <button class="btn btn-num btn-wide" data-action="digit" data-value="0">0</button>
+      <button class="btn btn-num" data-action="decimal">.</button>
+      <button class="btn btn-eq" data-action="equals">=</button>
+    </div>
+
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

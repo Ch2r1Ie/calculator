@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Calculator",
+  "version": "1.0.0",
+  "description": "A clean calculator extension",
+  "minimum_chrome_version": "100",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Calculator"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+C"
+      }
+    }
+  }
+}
